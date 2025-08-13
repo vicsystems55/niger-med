@@ -67,8 +67,8 @@
                                     </p>
 
                                     <div class="slider-btn mt-30">
-                                        <a href="services.html" class="btn ss-btn mr-15">Explore Services</a>
-                                        <a href="contact.html" class="btn ss-btn active">Book Appointment</a>
+                                        <a href="/services" class="btn ss-btn mr-15">Explore Services</a>
+                                       
                                     </div>
                                 </div>
                             </div>
